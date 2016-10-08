@@ -37,12 +37,13 @@
         "topic"=>{
           "value"=>"",
           "creator"=>"",
-          "last_set"=>0},
-          "purpose"=>{
-            "value"=>"mikutterでslack",
-            "creator"=>"USER_ID",
-            "last_set"=>UNIX_TIME
-          },
+          "last_set"=>0
+        },
+        "purpose"=>{
+          "value"=>"mikutterでslack",
+          "creator"=>"USER_ID",
+          "last_set"=>UNIX_TIME
+        },
         "num_members"=>1
       }
     ```
